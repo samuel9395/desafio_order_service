@@ -25,6 +25,7 @@ replay_pid*
 
 # Maven
 target/
+.mvn/wrapper/maven-wrapper.jar
 !**/src/main/**/target/
 !**/src/test/**/target/
 
@@ -56,6 +57,5 @@ build/
 ### VS Code ###
 .vscode/
 
-# Arquivos do projeto
-.mvn/wrapper/maven-wrapper.properties
+# HELP.md (se for gerado automaticamente)
 HELP.md
